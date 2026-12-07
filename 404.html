@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagina niet gevonden · Mercurius OS</title>
+  <!-- Served by the host for every unknown URL, at any depth: all paths are root-absolute.
+       nginx:  error_page 404 /404.html;   Apache:  ErrorDocument 404 /404.html
+       (Netlify, Vercel, Cloudflare Pages and GitHub Pages pick it up by themselves).
+       The particles are the site's own vortex (vortex-g.js), seen from the top like the
+       feedback cycle: its black hole is the "0" of 404 (world hook window.VG.pose). -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#05070a">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="preload" href="/assets/fonts/outfit-500.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: "Outfit"; src: url("/assets/fonts/outfit-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Outfit"; src: url("/assets/fonts/outfit-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Outfit"; src: url("/assets/fonts/outfit-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: "Geist Mono"; src: url("/assets/fonts/geist-mono-latin.woff2") format("woff2"); font-weight: 400 500; font-display: swap; }
+    *, *::before, *::after { box-sizing: border-box; }
+    :root { --ease: cubic-bezier(.2, .7, .2, 1); }
+    html, body { height: 100%; margin: 0; }
+    body {
+      overflow: hidden; background: #05070a; color: #d1d5db;
+      font: 400 18px/1.55 "Outfit", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* the vortex canvases (vortex-g.js) sit fixed behind everything */
+    .vg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+    .vg-rail { display: none; }
+    /* 12-column guides, as on the site */
+    body::before { content: ""; position: fixed; inset: 0 clamp(20px, 5vw, 64px); pointer-events: none;
+      background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .03) 0 1px, transparent 1px calc(100% / 12)); }
+
+    .top { position: fixed; z-index: 2; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between;
+      padding: 18px clamp(20px, 5vw, 64px); }
+    .logo { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 600; font-size: 20px; letter-spacing: -0.01em; }
+    .logo img { width: 36px; height: 36px; }
+    .logo span span { color: #c58a32; }
+    .kicker { font: 500 12px/1 "Geist Mono", ui-monospace, Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; color: #9ca3af; }
+    .kicker b { color: #c58a32; font-weight: 500; }
+
+    main { position: relative; z-index: 1; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 96px 24px 56px; text-align: center; }
+    /* 4 · vortex · 4 — the 0 is an empty slot the vortex is parked in */
+    .big { display: flex; align-items: center; justify-content: center; margin: 0;
+      font-weight: 600; font-size: clamp(150px, 31vw, 440px); line-height: .8; letter-spacing: -0.06em; color: #fff;
+      user-select: none; }
+    .big span { background: linear-gradient(180deg, #ffffff 25%, #b9a382 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+      text-shadow: none; filter: drop-shadow(0 10px 40px rgba(5, 7, 10, .8)); }
+    .big .o { width: .78em; height: .8em; flex: none; }
+    h1 { margin: clamp(20px, 3vh, 36px) 0 14px; color: #fff; font-weight: 500; font-size: clamp(30px, 4.4vw, 56px); line-height: 1.06;
+      letter-spacing: -0.04em; text-wrap: balance; text-shadow: 0 2px 24px rgba(5, 7, 10, .9); }
+    p { margin: 0 auto 34px; max-width: 520px; font-size: clamp(17px, 1.4vw, 20px); color: #9ca3af; text-shadow: 0 2px 20px rgba(5, 7, 10, .95); }
+    /* the site's primary CTA (styles.css .btn--primary.btn--lg.btn--shine): lift, glow, shine sweep */
+    .btn {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 30px;
+      border: 1px solid transparent; border-radius: 999px;
+      background: #c58a32; color: #05070a; font-weight: 600; font-size: 18px; line-height: 1; letter-spacing: -0.005em; white-space: nowrap; text-decoration: none;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 1px 2px rgba(0, 0, 0, .4);
+      transition: background-color 200ms var(--ease), box-shadow 200ms var(--ease), transform 200ms var(--ease);
+    }
+    .btn:hover { background: #d69c45; transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), 0 8px 24px -6px rgba(197, 138, 50, .55); }
+    .btn:active { transform: translateY(0) scale(.98); }
+    .btn::after { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: -75%; width: 50%;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent); transform: skewX(-20deg); transition: left 700ms var(--ease); }
+    .btn:hover::after { left: 130%; }
+    .btn svg { flex: none; width: 18px; height: 18px; margin-right: -2px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 200ms var(--ease); }
+    .btn:hover svg { transform: translateX(3px); }
+    .btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 2px #05070a; }
+    .logo:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .btn, .btn::after, .btn svg { transition: none; } }
+    @media (max-width: 640px) {
+      .kicker { display: none; }
+      .big .o { width: .72em; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/" data-home>
+      <img src="/assets/logo-128.png" width="36" height="36" alt="">
+      <span>Mercurius <span>OS</span></span>
+    </a>
+    <span class="kicker" aria-hidden="true">Error <b>404</b> · signal lost</span>
+  </header>
+  <main>
+    <div class="big" role="img" aria-label="404"><span>4</span><i class="o" data-zero></i><span>4</span></div>
+    <h1 data-t="title">Deze pagina bestaat niet</h1>
+    <p data-t="text">De link klopt niet meer of de pagina is verplaatst. Op de homepage vind je alles over Mercurius OS.</p>
+    <a class="btn" href="/" data-home>
+      <span data-t="cta">Naar de homepage</span>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg>
+    </a>
+  </main>
+  <script>
+    // Same language order as the site: earlier choice (main.js, "mos-lang") → browser language → Dutch.
+    (function () {
+      var T = {
+        en: ["Page not found · Mercurius OS", "This page doesn't exist", "The link is out of date or the page has moved. The homepage has everything about Mercurius OS.", "Go to the homepage"],
+        no: ["Fant ikke siden · Mercurius OS", "Denne siden finnes ikke", "Lenken er utdatert, eller siden er flyttet. På forsiden finner du alt om Mercurius OS.", "Til forsiden"],
+        sv: ["Sidan hittades inte · Mercurius OS", "Den här sidan finns inte", "Länken är inaktuell eller så har sidan flyttats. På startsidan hittar du allt om Mercurius OS.", "Till startsidan"],
+        da: ["Siden blev ikke fundet · Mercurius OS", "Denne side findes ikke", "Linket er forældet, eller siden er flyttet. På forsiden finder du alt om Mercurius OS.", "Til forsiden"],
+        fi: ["Sivua ei löytynyt · Mercurius OS", "Tätä sivua ei ole olemassa", "Linkki on vanhentunut tai sivu on siirretty. Etusivulta löydät kaiken Mercurius OS:stä.", "Etusivulle"]
+      };
+      var alias = { nb: "no", nn: "no" }, lang = null;
+      try { lang = localStorage.getItem("mos-lang"); } catch (e) {}
+      if (lang !== "nl" && !T[lang]) {
+        lang = "nl";
+        var list = navigator.languages || [navigator.language || ""];
+        for (var i = 0; i < list.length; i++) {
+          var c = String(list[i]).slice(0, 2).toLowerCase(); c = alias[c] || c;
+          if (c === "nl" || T[c]) { lang = c; break; }
+        }
+      }
+      if (lang === "nl") return;
+      var t = T[lang];
+      document.documentElement.lang = lang === "no" ? "nb" : lang;
+      document.title = t[0];
+      document.querySelector('[data-t="title"]').textContent = t[1];
+      document.querySelector('[data-t="text"]').textContent = t[2];
+      document.querySelector('[data-t="cta"]').textContent = t[3];
+      [].forEach.call(document.querySelectorAll("[data-home]"), function (a) { a.setAttribute("href", "/" + lang + "/"); });
+    })();
+
+    // Park the vortex (vortex-g.js world hook) in the "0": top view, as in the feedback cycle,
+    // so the funnel's black hole is the zero.
+    (function () {
+      var zero = document.querySelector("[data-zero]");
+      var VG = (window.VG = window.VG || {});
+      function park() {
+        var r = zero.getBoundingClientRect();
+        VG.pose = { cx: r.left + r.width / 2, cy: r.top + r.height * 0.5, S: r.width * 0.75,
+          disk: .12, streams: 0, op: .85, pitch: 1.53, roll: 0, hole: .3, hud: .2, hero: 0, stick: 0 };
+        VG.w = 1;
+      }
+      park();
+      addEventListener("resize", park);
+      if (document.fonts) document.fonts.ready.then(park);
+    })();
+  </script>
+  <script src="/vortex-g.js"></script>
+</body>
+</html>

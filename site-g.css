@@ -1,0 +1,124 @@
+/* prototype-g — hero G's editorial style carried through the whole page.
+   Loaded after ../styles.css and hero-g.css; only overrides. */
+
+/* Sharper, more technical shapes */
+:root { --r-lg: 6px; --r-xl: 10px; --r-md: 6px; }
+
+/* Typeface: Outfit (Fontshare) replaces DM Sans */
+:root {
+  --font-sans: 'Outfit', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+.mock { border-radius: 10px; }
+
+/* The vortex layer (vortex-g.js): fixed, behind everything */
+.vg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+
+/* 12-column guides behind the whole page (was hero-only) */
+.hg__guides { display: none; }
+body::before { content: ""; position: fixed; z-index: -1; inset: 0 var(--gutter); max-width: var(--container); margin: 0 auto; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .03) 0 1px, transparent 1px calc(100% / 12)); }
+
+/* Section index: (02) · PLATFORM, counted in reading order (hero = 01) */
+main { counter-reset: sec 1; }
+main .section .eyebrow { counter-increment: sec; }
+main .section .eyebrow::before { content: "(" counter(sec, decimal-leading-zero) ") · "; color: var(--c-muted); }
+
+/* Hairline at the top of each section, fading out at both ends */
+main > .section { position: relative; }
+main > .section::before { content: ""; position: absolute; top: 0; left: 50%; width: min(var(--container), 100% - 2 * var(--gutter)); height: 1px; transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(197, 138, 50, .35) 20%, rgba(197, 138, 50, .35) 80%, transparent); }
+
+/* Headings: same tight editorial tracking as the hero */
+main h2 { letter-spacing: -0.04em; }
+.section-head__intro { color: var(--c-muted); }
+
+/* Text over the vortex stays readable */
+.loop__copy, .section-head, .case-layout__aside, .faq-layout .section-head, .contact__copy { text-shadow: 0 2px 20px rgba(5, 7, 10, .85); }
+
+/* Feedback loop: the vortex is the ring now; keep the dashed ring subtle */
+#loop .cycle__ring { border-color: rgba(197, 138, 50, .22); }
+
+/* Side rail: a hairline that fills with scroll progress (vortex-g.js), wide screens only */
+.vg-rail { position: fixed; z-index: 4; left: max(16px, calc((100vw - var(--container)) / 2 - 72px)); top: 50%; transform: translate(-8px, -50%); display: none; flex-direction: column; align-items: center; gap: 14px;
+  font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--c-muted); opacity: 0; pointer-events: none; transition: opacity 400ms var(--ease), transform 400ms var(--ease); }
+.vg-rail.is-on { opacity: 1; transform: translate(0, -50%); }
+.vg-rail__bar { position: relative; display: block; width: 1px; height: 180px; background: var(--c-border); }
+.vg-rail__bar i { position: absolute; inset: 0; background: var(--c-accent); transform-origin: top; transform: scaleY(0); box-shadow: 0 0 8px rgba(197, 138, 50, .6); }
+@media (min-width: 1360px) { .vg-rail { display: flex; } }
+@media (prefers-reduced-motion: reduce) { .vg-rail { transition: none; } }
+
+/* The vortex's flared top runs up behind the transparent header: a soft fade
+   keeps the nav readable (once scrolled the header has its own background). */
+.site-header::before { content: ""; position: absolute; z-index: -1; inset: 0 0 -48px; background: linear-gradient(rgba(5, 7, 10, .82), rgba(5, 7, 10, .5) 55%, transparent); pointer-events: none; transition: opacity var(--dur) var(--ease); }
+.site-header.is-scrolled::before { opacity: 0; }
+
+/* Hero copy: mirrored around the vortex. Equal columns, left block flush to
+   the left edge, right block flush to the right edge, kickers on one line,
+   and the row centred on the logo (vortex-g.js puts it at 56% of the hero). */
+.hg__copy { grid-template-columns: minmax(0, 1fr) minmax(0, 30%) minmax(0, 1fr); align-items: start; transform: translateY(calc(6svh - var(--header-h) / 2)); }
+.hg__right { justify-self: end; max-width: 380px; text-align: right; }
+.hg__right .hero__actions, .hg__right .hero__notes { justify-content: flex-end; }
+.hg__right .hero__notes { flex-direction: column; align-items: flex-end; gap: var(--s-2); }
+.hg__sub { font-size: var(--fs-lg); line-height: 1.5; color: var(--c-text); }
+.hg__kicker--live { display: flex; justify-content: flex-end; align-items: center; gap: 8px; color: var(--c-muted); }
+.hg__kicker--live i { width: 6px; height: 6px; border-radius: 50%; background: var(--c-success); box-shadow: 0 0 8px var(--c-success); animation: pulse 2s ease-in-out infinite; }
+@media (max-width: 1100px) {
+  .hg__copy { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); align-items: start; transform: none; }
+}
+@media (max-width: 720px) {
+  .hg__copy { grid-template-columns: 1fr; }
+  .hg__right { justify-self: start; max-width: none; text-align: left; }
+  .hg__right .hero__actions, .hg__right .hero__notes { justify-content: flex-start; }
+  .hg__right .hero__notes { flex-direction: row; align-items: center; }
+  .hg__kicker--live { display: none; }
+}
+
+/* Platform = the socials, right under the hero. The vortex (vortex-g.js)
+   hovers in the space above the row and its output lines land on the tiles.
+   Order: tiles → heading → detail panel (dash chrome dropped). */
+#platform { padding-top: clamp(320px, 50vh, 480px); }
+#platform > .container { display: flex; flex-direction: column; }
+#platform .dash, #platform .dash__body { display: contents; }
+#platform .dash__bar { display: none; }
+#platform .channels { order: 0; padding: 0; border: 0; }
+#platform .dash__label { text-align: center; font-family: var(--font-mono); font-weight: 500; letter-spacing: .14em; margin-bottom: var(--s-5); }
+#platform .channels__grid { grid-template-columns: repeat(10, minmax(0, 1fr)); gap: var(--s-3); } /* one row: the hero streams land on each tile */
+#platform .channel { background: rgba(8, 10, 16, .62); border: 1px solid var(--c-border); -webkit-backdrop-filter: var(--glass); backdrop-filter: var(--glass); }
+#platform .channel:hover { border-color: rgba(197, 138, 50, .55); }
+#platform .channel.is-hit { animation: tile-hit 600ms var(--ease); }
+@keyframes tile-hit { 25% { border-color: rgba(197, 138, 50, .9); box-shadow: 0 0 0 3px rgba(197, 138, 50, .16), 0 0 26px rgba(197, 138, 50, .4); } }
+#platform .channel.is-hit .channel__logo { fill: var(--brand, var(--c-accent)); }
+#platform .section-head { order: 1; margin: var(--s-10) auto var(--s-7); }
+#platform .channel-panel { order: 2; width: 100%; max-width: 760px; min-height: 220px; margin: 0 auto; border: 1px solid var(--c-border); border-radius: var(--r-xl);
+  background: radial-gradient(80% 90% at 100% 100%, var(--c-accent-soft), transparent 70%), var(--c-card); -webkit-backdrop-filter: var(--glass); backdrop-filter: var(--glass); }
+@media (max-width: 960px) { #platform .channels__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 720px) { #platform { padding-top: clamp(260px, 40vh, 360px); } #platform .section-head { margin-top: var(--s-8); } }
+@media (prefers-reduced-motion: reduce) { #platform .channel.is-hit { animation: none; } }
+/* Lines need room: more space above the socials; the label moves out of their way */
+#platform { padding-top: clamp(380px, 64vh, 600px); }
+#platform .dash__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 720px) { #platform { padding-top: clamp(300px, 48vh, 420px); } }
+
+/* Socials, step 2: no heading between the tiles and the info — the detail
+   panel sits right under the row (heading kept for screen readers / SEO).
+   Icons are plain white; only the active group (selected tile + its related
+   tiles) shows its brand colour and a gold frame. */
+#platform .section-head { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#platform .channel-panel { margin-top: var(--s-5); max-width: none; }
+#platform .channel .channel__logo, #platform .channel:hover .channel__logo, #platform .channel.is-hit .channel__logo { fill: #fff; }
+#platform .channel[aria-pressed="true"] .channel__logo, #platform .channel.is-related .channel__logo { fill: var(--brand, var(--c-accent)); }
+#platform .channel.is-related { border: 1px solid rgba(197, 138, 50, .45); background: rgba(8, 10, 16, .62); }
+#platform .channel[aria-pressed="true"] { border-color: var(--c-accent); }
+#platform .channel:not([aria-pressed="true"]):not(.is-related) .channel__name { color: var(--c-muted); }
+#platform .channel:not([aria-pressed="true"]):not(.is-related):hover .channel__name { color: var(--c-ink); }
+
+/* Hero copy, minimal: title + one button, on the left, centred on the core */
+.hg__left .hero__actions { margin-top: var(--s-6); }
+.hg__left .hg__sub { margin-top: var(--s-4); max-width: 36ch; font-size: var(--fs-lg); line-height: 1.45; }
+@media (max-width: 720px) { .hg__left .hero__actions .btn { flex: 1 1 100%; } }
+
+/* Right: a small detail note, connected to the core by a line (vortex-g.js) */
+.hg__note { grid-column: 3; align-self: center; justify-self: end; width: 240px; max-width: 240px; margin: 0; padding-left: 2px; font-size: var(--fs-sm); line-height: 1.55; color: var(--c-muted); text-shadow: 0 2px 20px rgba(5, 7, 10, .9); }
+.hg__note-k { display: block; margin-bottom: 6px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--c-accent); }
+@media (max-width: 1100px) { .hg__note { display: none; } }

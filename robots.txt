@@ -1,0 +1,6 @@
+# Production domain https://www.mercuriusos.com/ (the host redirects mercuriusos.com and http there; also in main.js, scripts/build.mjs and the pages' <head>).
+User-agent: *
+Allow: /
+Disallow: /scripts/
+
+Sitemap: https://www.mercuriusos.com/sitemap.xml

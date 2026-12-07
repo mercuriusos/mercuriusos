@@ -1,0 +1,77 @@
+/* Mercurius OS · prototype-h — "Quicksilver" page loader (loader.js).
+   Shown only with JS and without reduced motion: the head script adds
+   html.is-loading, loader.js adds .is-live. Removed from the DOM when done. */
+
+.mosl { display: none; }
+.is-loading .mosl, .mosl.is-live { display: block; position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: var(--c-bg); color: var(--c-ink); cursor: progress; user-select: none; -webkit-user-select: none; }
+.is-loading { overflow: hidden; }
+
+/* the same 12-column guides as the page, plus a faint warm pool under the drop */
+.mosl::before { content: ""; position: absolute; inset: 0 var(--gutter); max-width: var(--container); margin: 0 auto; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, .03) 0 1px, transparent 1px calc(100% / 12)); }
+.mosl::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at var(--cx, 50%) var(--cy, 56%), rgba(197, 138, 50, .08), transparent min(42vw, 520px)); }
+
+/* the iris: a hole that opens from the vortex neck (set per frame by loader.js) */
+.mosl.is-opening { cursor: auto; pointer-events: none;
+  -webkit-mask-image: radial-gradient(circle at var(--lx) var(--ly), transparent var(--lr), #000 calc(var(--lr) + 1px));
+          mask-image: radial-gradient(circle at var(--lx) var(--ly), transparent var(--lr), #000 calc(var(--lr) + 1px)); }
+
+.mosl__gl, .mosl__fx { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.mosl__tags { position: absolute; inset: 0; pointer-events: none; }
+.mosl__tag { position: absolute; left: 0; top: 0; font-family: var(--font-mono); font-size: 10px; font-weight: 500; line-height: 1; letter-spacing: .14em; text-transform: uppercase; color: var(--c-muted); white-space: nowrap; opacity: 0; will-change: transform, opacity; }
+.mosl__tag b { color: var(--c-accent); font-weight: 500; margin-right: .5em; }
+
+/* text lines slide in through a mask, and out the top at the end */
+.mosl__ln { display: block; overflow: hidden; }
+.mosl__ln > span { display: block; transform: translateY(105%); transition: transform 900ms var(--ease); transition-delay: calc(var(--i, 0) * 70ms + 120ms); }
+.mosl.is-in .mosl__ln > span { transform: none; }
+.mosl.is-out .mosl__ln > span { transform: translateY(-105%); transition: transform 560ms cubic-bezier(.7, 0, .84, 0); transition-delay: calc(var(--i, 0) * 40ms); }
+
+.mosl__meta { position: absolute; z-index: 2; margin: 0; top: calc(var(--header-h) + 18px); font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--c-muted); }
+.mosl__meta b { color: var(--c-accent); font-weight: 500; }
+.mosl__meta--tl { left: max(var(--gutter), calc((100% - var(--container)) / 2)); }
+.mosl__meta--tr { right: max(var(--gutter), calc((100% - var(--container)) / 2)); text-align: right; }
+.mosl__state { display: inline-block; min-width: 7ch; text-align: left; color: var(--c-ink); }
+.mosl__dot { display: inline-block; animation: mosl-blink 1s steps(2, jump-none) infinite; }
+.mosl.is-done .mosl__dot { animation: none; }
+
+.mosl__foot { position: absolute; z-index: 2; left: max(var(--gutter), calc((100% - var(--container)) / 2)); right: max(var(--gutter), calc((100% - var(--container)) / 2)); bottom: clamp(20px, 4.5vh, 44px);
+  display: flex; align-items: flex-end; justify-content: space-between; gap: var(--s-6); }
+
+/* agent log, bottom left */
+.mosl__log { margin: 0; padding: 0 0 .9em; list-style: none; display: grid; gap: 7px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--c-muted); }
+.mosl__log li > span { display: grid; grid-template-columns: 2.6em minmax(0, 1fr) 3.4em; gap: .9em; align-items: baseline; }
+.mosl__log em { font-style: normal; color: rgba(255, 255, 255, .22); text-align: right; }
+.mosl__log .is-active em { color: var(--c-accent); animation: mosl-blink .5s steps(2, jump-none) infinite; }
+.mosl__log .is-done { color: var(--c-ink); }
+.mosl__log .is-done em { color: var(--c-accent); }
+
+/* odometer, bottom right */
+.mosl__count { display: flex; align-items: flex-start; margin: 0; font-family: var(--font-sans); font-weight: 500; font-size: clamp(4.25rem, 2rem + 9vw, 11.5rem); line-height: 1; letter-spacing: -.05em; font-variant-numeric: tabular-nums; color: var(--c-ink); }
+.mosl__count > .mosl__ln > span { display: flex; align-items: flex-start; }
+.mosl__col { display: block; height: 1em; overflow: hidden; transition: opacity 400ms var(--ease); }
+.mosl__strip { display: flex; flex-direction: column; will-change: transform; }
+.mosl__strip i { display: block; height: 1em; font-style: normal; text-align: center; letter-spacing: 0; } /* the count's negative tracking clipped each digit's right edge */
+.mosl__pct { margin: .14em 0 0 .12em; font-family: var(--font-mono); font-size: .16em; letter-spacing: .1em; color: var(--c-accent); }
+
+/* hairline progress across the bottom */
+.mosl__bar { position: absolute; z-index: 2; left: max(var(--gutter), calc((100% - var(--container)) / 2)); right: max(var(--gutter), calc((100% - var(--container)) / 2)); bottom: clamp(10px, 2vh, 20px); height: 1px; background: rgba(255, 255, 255, .07); }
+.mosl__bar i { position: absolute; inset: 0; transform-origin: left; transform: scaleX(var(--p, 0)); background: linear-gradient(90deg, rgba(197, 138, 50, .2), var(--c-accent)); box-shadow: 0 0 12px rgba(197, 138, 50, .6); }
+.mosl.is-out .mosl__bar i { transform-origin: right; transform: scaleX(0); transition: transform 700ms cubic-bezier(.7, 0, .2, 1); }
+
+@keyframes mosl-blink { 50% { opacity: 0; } }
+
+/* while loading: the hero copy waits (its .rise delays start on reveal), the header drops in */
+.is-loading .hg .rise { animation-play-state: paused; }
+.js .site-header__inner { transition: opacity 900ms var(--ease) 700ms, transform 900ms var(--ease) 700ms; }
+.is-loading .site-header__inner { opacity: 0; transform: translateY(-14px); }
+
+@media (max-width: 720px) {
+  .mosl__meta--tr { display: none; }
+  /* phones: the counter on the right, the agent log under it in the bottom-left corner */
+  .mosl__foot { flex-direction: column-reverse; align-items: flex-end; gap: var(--s-4); }
+  .mosl__count { font-size: clamp(4rem, 24vw, 6.5rem); }
+  .mosl__log { align-self: flex-start; font-size: 10px; padding: 0; }
+  .mosl__tag { font-size: 9px; }
+}

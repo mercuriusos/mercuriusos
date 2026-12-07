@@ -1,0 +1,180 @@
+/* prototype-h — the world after the platform. Loaded after styles.css, hero-g.css, site-g.css.
+   Every world class is prefixed w- (a borrowed class like .stage could paint over the canvases).
+   Components inside the chapters (mock, flow, tl-step, roi, case-step, tier, faq, form) keep their
+   own styles from styles.css; this file only places them in the world. */
+
+/* ---------- layers (fixed; the document only scrolls the spacer) ---------- */
+.w-overlay, .w-world, .w-stage { position: fixed; inset: 0; pointer-events: none; }
+.w-overlay { z-index: 1; width: 100%; height: 100%; display: block; }
+.w-world { z-index: 2; perspective: 1400px; perspective-origin: 50% 50%; overflow: hidden; }
+.w-plane, .w-pins, .w-hits { position: absolute; inset: 0; transform-style: preserve-3d; }
+.w-plane { transform-origin: 50% 50%; visibility: hidden; will-change: transform; }
+.w-plane canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.w-stage { z-index: 3; }
+.w-spacer { width: 1px; }
+html:not(.in-world) .w-overlay { visibility: hidden; }
+/* Out of view the stage, its chapters and their items are see-through and click-through, but
+   never visibility:hidden or inert: keyboard and screen-reader users must still reach them
+   (engine.js flies the camera to whatever gets keyboard focus). */
+html:not(.in-world) .w-stage { opacity: 0; }
+
+.w-chapter { position: absolute; inset: 0; perspective: 1200px; opacity: 0; }
+.w-chapter.is-live :is(a, button, input, label, select, textarea, summary, output, [data-interactive]) { pointer-events: auto; }
+.w-chapter.is-live :is(.form-card, .roi, .tier, .mock, .faq) { pointer-events: auto; }
+.w-chapter .is-gone, .w-chapter .is-gone * { pointer-events: none !important; }
+/* headings that in-page links move focus to (chapters.js): focus target, not a control */
+.w-chapter h2[tabindex="-1"]:focus { outline: none; box-shadow: none; }
+[data-in] { will-change: transform, opacity; }
+.w-moving, .w-moving * { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+
+/* chapter index like the rest of the page: (05) · ROI-CALCULATOR */
+.w-idx::before { content: "(" attr(data-idx) ") · "; color: var(--c-muted); }
+/* decorative numbering: screen readers skip it (empty alt text; browsers without it keep the line above) */
+.w-idx::before { content: "(" attr(data-idx) ") · " / ""; }
+.w-chapter h2 { letter-spacing: -0.04em; }
+.w-chapter .w-copy, .w-chapter .section-head, .w-case__aside, .contact__copy { text-shadow: 0 2px 20px rgba(5, 7, 10, .85); }
+
+/* shared columns */
+.w-left { position: absolute; top: var(--header-h); bottom: 0; left: max(var(--gutter), calc((100vw - var(--container)) / 2)); width: min(470px, 36vw); display: flex; flex-direction: column; justify-content: center; gap: var(--s-6); }
+.w-copy .section-head__intro { margin-top: var(--s-4); font-size: var(--fs-sm); }
+.w-copy h2 { font-size: clamp(1.9rem, 1.1rem + 1.8vw, 2.8rem); margin-top: var(--s-3); }
+
+/* 03 · workflow: copy left, the live dashboard right */
+.w-flow .flow { margin: 0; transform-origin: 0 0; }
+.w-mock { position: absolute; top: calc(var(--header-h) + 2vh); bottom: 4vh; right: max(var(--gutter), calc((100vw - var(--container)) / 2)); width: min(640px, 50vw); display: flex; align-items: center; }
+.w-mock .hero__visual { width: 100%; margin: 0; }
+
+/* 03 · the four steps as stations */
+.w-station { position: absolute; top: calc(var(--header-h) + 9vh); left: max(var(--gutter), calc((100vw - var(--container)) / 2)); width: min(440px, 36vw); margin: 0; background: rgba(8, 9, 12, .82); }
+.w-station p:last-child { font-size: var(--fs-sm); }
+.w-clock { position: absolute; top: calc(var(--header-h) + 2vh); right: max(var(--gutter), calc((100vw - var(--container)) / 2)); display: flex; flex-direction: column; align-items: flex-end; gap: 4px; margin: 0; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--c-muted); }
+.w-clock b { color: var(--c-accent); font-weight: 500; font-size: 14px; letter-spacing: .06em; }
+.w-cta { position: absolute; left: 50%; top: 50%; width: min(1000px, calc(100vw - 2 * var(--gutter))); margin-left: calc(min(1000px, calc(100vw - 2 * var(--gutter))) / -2); translate: 0 -50%; }
+.w-cta .cta-band { margin: 0; }
+
+/* 04 · loop: steps orbit the vortex (placed by chapters.js) */
+.w-orbit { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+.w-ostep { position: absolute; left: 0; top: 0; width: 190px; text-align: center; opacity: 0; will-change: transform, opacity; transition: color 300ms; }
+.w-ostep .cycle__icon { display: inline-grid; place-items: center; width: 40px; height: 40px; margin-bottom: 8px; border-radius: 50%; border: 1px solid rgba(197, 138, 50, .45); background: #0a0806; color: var(--c-accent); transition: background 300ms, box-shadow 300ms; }
+.w-ostep .cycle__icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.w-ostep b { display: block; color: var(--c-ink); font-weight: 500; }
+.w-ostep small { display: block; margin-top: 4px; color: var(--c-muted); font-size: 12.5px; line-height: 1.45; text-shadow: 0 2px 12px #05070a; }
+.w-ostep.is-on .cycle__icon { background: var(--c-accent); color: var(--c-on-accent); box-shadow: 0 0 0 6px rgba(197, 138, 50, .14), 0 0 30px rgba(197, 138, 50, .5); }
+
+/* 05 · ROI: heading left, calculator right */
+.w-roi { position: absolute; inset: var(--header-h) 0 0; display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.5fr); align-items: center; gap: var(--s-8); max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
+.w-roi__head { align-self: start; padding-top: 10vh; }
+.w-roi__head .section-head { margin: 0; text-align: left; }
+.w-roi__calc .roi { margin: 0; }
+
+/* 06 · case: aside left, the line in the middle, one step card at a time on the right */
+.w-case__steps { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+.w-cstep { position: absolute; top: 50%; left: 58.5%; width: min(500px, 38vw); margin: 0; will-change: transform, opacity; }
+.w-case__aside { width: min(430px, 34vw); }
+.w-case__aside .stat { margin-top: var(--s-5); }
+
+/* 07 · pricing */
+/* the old pricing layout at full size; it is taller than one screen, so chapters.js glides the
+   camera down over it (translateY on .w-pricing) instead of shrinking it */
+.w-pricing { position: absolute; top: var(--header-h); left: 0; right: 0; display: flex; flex-direction: column; gap: var(--s-7); max-width: var(--container); margin: 0 auto; padding: 6vh var(--gutter) 8vh; will-change: transform; }
+.w-pricing .tiers { margin: 0; }
+.w-pricing__head { display: flex; flex-direction: column; align-items: center; gap: var(--s-4); }
+.w-pricing__head .section-head { margin: 0; }
+.w-pricing__head .section-head__intro { max-width: 760px; }
+.w-pricing .billing { margin: 0; }
+.w-pricing .tier { margin: 0; }
+.w-pricing .assurance { margin: 0 auto; }
+
+/* 08 · FAQ */
+.w-faq { position: absolute; inset: var(--header-h) 0 0; align-content: center; }
+
+/* 09 · demo + footer */
+.w-demo { position: absolute; inset: var(--header-h) 0 96px; display: flex; align-items: center; }
+.w-demo .contact__inner { width: 100%; }
+.w-footbar { position: absolute; left: 0; right: 0; bottom: 0; }
+.w-footer { padding: 0; border: 0; background: none; }
+.w-footer .site-footer__inner { display: none; }
+.w-footer .site-footer__bottom { margin: 0 auto; padding-block: 18px; border-top: 1px solid var(--c-border); }
+
+
+/* in the world the side rail is the chapter index */
+html.in-world .vg-rail { z-index: 45; }
+
+@media (max-width: 1100px) {
+  .w-left { width: min(520px, 46vw); }
+  .w-left.w-case__aside { width: min(430px, 37vw); } /* stays left of the line + hourglass */
+  .w-mock { width: 50vw; }
+  .w-roi { grid-template-columns: 1fr; align-content: center; }
+  .w-roi__head { padding-top: 0; }
+  .w-roi__head .section-head__intro { display: none; }
+}
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
+  /* phones: copy on top, the visual below; anything taller than the screen glides by (chapters.js) */
+  .w-left { top: calc(var(--header-h) + 3vh); bottom: auto; left: var(--gutter); right: var(--gutter); width: auto; justify-content: flex-start; gap: var(--s-4); }
+  .w-copy h2 { font-size: clamp(1.55rem, 6.6vw, 2rem); }
+  .w-copy .section-head__intro { font-size: 14px; line-height: 1.5; }
+
+  /* 03 workflow: the dashboard under the copy, scaled to the space that is left */
+  .w-mock { top: auto; bottom: 3vh; left: var(--gutter); right: var(--gutter); width: auto; display: block; transform-origin: 50% 100%; }
+  .w-mock .hero__visual { padding: 0; }
+  .w-mock .mock__body { grid-template-columns: 1fr; }
+  .w-mock .mock__side, .w-mock .float-card { display: none; }
+
+  /* 03 the four agents: card on top, drawing in the middle, timeline at the bottom */
+  .w-station { top: calc(var(--header-h) + 2vh); left: var(--gutter); right: var(--gutter); width: auto; padding: var(--s-5); }
+  .w-station h3 { font-size: 17px; }
+  .w-station p:last-child { font-size: 13.5px; line-height: 1.5; }
+  .w-clock { top: auto; bottom: calc(10vh + 24px); right: var(--gutter); }
+
+  /* 04 loop: copy on top, the orbit underneath; only the active step shows its line */
+  .loop__copy .loop__lead { font-size: 15px; }
+  .loop__copy p { font-size: 14px; }
+  .w-ostep { width: 136px; }
+  .w-ostep small { display: none; }
+  .w-ostep.is-on small { display: block; }
+
+  /* 05 ROI: heading + calculator in one column that glides */
+  .w-roi { inset: auto 0; top: var(--header-h); display: block; padding: 3vh var(--gutter) 7vh; }
+  .w-roi__head { padding: 0 0 var(--s-5); }
+  .w-roi__head .section-head__intro { display: block; font-size: 14px; }
+
+  /* 06 case: first the story and the number, then the steps (chapters.js swaps them) */
+  .w-case__aside { display: flex; }
+  .w-left.w-case__aside { width: auto; } /* full width like the other chapters (beats the 1100px rule) */
+  .w-case__aside .case-layout__intro { font-size: 14px; }
+  .w-cstep { left: var(--cstep-x, 56px); right: var(--gutter); width: auto; }
+  /* the step number plugs the card onto the connector from the line (chapters.js draws it) */
+  .w-cstep::before { left: 0; top: 50%; transform: translate(-50%, -50%); }
+
+  /* 07 pricing: the plans stack; the column glides */
+  .w-pricing { padding-top: 3vh; gap: var(--s-6); }
+
+  /* 09 demo: copy + form glide, the footer arrives at the end */
+  .w-demo { inset: auto 0; top: var(--header-h); display: block; padding: 3vh 0 160px; }
+  .w-footer .site-footer__bottom { flex-wrap: wrap; gap: 6px 16px; }
+  /* footer: links + credit wrap to a second line; company details (KvK, btw) add two more */
+  .w-demo:has(~ .w-footbar .site-footer__company:not([hidden])) { padding-bottom: 215px; }
+}
+
+
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
+  /* ROI: leave room on the right of the heading for the small hourglass */
+  .w-roi__head .section-head { padding-right: 96px; }
+}
+
+@media (min-width: 761px) and (max-width: 1100px) and (orientation: portrait) {
+  /* portrait tablets: the stacked phone layout, with comfortable line lengths */
+  .w-left, .w-left.w-case__aside { right: auto; width: min(640px, calc(100vw - 2 * var(--gutter))); }
+  .w-station { right: auto; width: min(600px, calc(100vw - 2 * var(--gutter))); }
+  .w-cstep { right: auto; width: min(560px, calc(100vw - 80px)); }
+  .w-mock { left: 50%; right: auto; width: min(640px, calc(100vw - 2 * var(--gutter))); translate: -50% 0; }
+  .w-roi, .w-pricing, .w-demo .contact__inner { max-width: 720px; margin-inline: auto; }
+}
+
+@media (min-width: 761px) and (max-height: 560px) {
+  /* landscape phones: side by side stays, but tall blocks glide (chapters.js) instead of shrinking */
+  .w-roi { bottom: auto; padding-block: 3vh 8vh; }
+  .w-roi__head { padding-top: 0; }
+  .w-demo { bottom: auto; padding-block: 3vh 96px; }
+  .w-left.w-case__aside { bottom: auto; justify-content: flex-start; padding-block: 3vh 6vh; }
+}

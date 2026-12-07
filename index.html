@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mercurius OS</title>
+  <meta name="description" content="Mercurius OS begrijpt, creëert en optimaliseert content voor elk social kanaal. Autonome AI-agents orkestreren je volledige socialmedialandschap.">
+  <!-- SEO: one URL per language. This file is "/" (Dutch, default) and the template
+       for /en/, /no/, /sv/, /da/ and /fi/: run  node scripts/build.mjs  after editing it
+       (or any content file / prices.js). The build also refreshes this file's no-JS
+       text, <head> tags and JSON-LD; main.js keeps them in sync after a switch.
+       Production domain https://www.mercuriusos.com/ (the host redirects mercuriusos.com and http there; also in main.js,
+       robots.txt and scripts/build.mjs). -->
+  <link rel="canonical" href="https://www.mercuriusos.com/">
+  <link rel="alternate" hreflang="nl" href="https://www.mercuriusos.com/">
+  <link rel="alternate" hreflang="en" href="https://www.mercuriusos.com/en/">
+  <link rel="alternate" hreflang="no" href="https://www.mercuriusos.com/no/">
+  <link rel="alternate" hreflang="sv" href="https://www.mercuriusos.com/sv/">
+  <link rel="alternate" hreflang="da" href="https://www.mercuriusos.com/da/">
+  <link rel="alternate" hreflang="fi" href="https://www.mercuriusos.com/fi/">
+  <link rel="alternate" hreflang="x-default" href="https://www.mercuriusos.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mercurius OS">
+  <meta property="og:url" content="https://www.mercuriusos.com/">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="nb_NO">
+  <meta property="og:locale:alternate" content="sv_SE">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="fi_FI">
+  <meta property="og:title" content="Mercurius OS">
+  <meta property="og:description" content="Mercurius OS begrijpt, creëert en optimaliseert content voor elk social kanaal. Autonome AI-agents orkestreren je volledige socialmedialandschap.">
+  <meta property="og:image" content="https://www.mercuriusos.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mercurius OS">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mercurius OS">
+  <meta name="twitter:description" content="Mercurius OS begrijpt, creëert en optimaliseert content voor elk social kanaal. Autonome AI-agents orkestreren je volledige socialmedialandschap.">
+  <meta name="twitter:image" content="https://www.mercuriusos.com/assets/og-image.png">
+  <meta name="theme-color" content="#05070a">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/logo-128.png">
+  <link rel="preload" href="assets/fonts/outfit-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="hero-g.css">
+  <link rel="stylesheet" href="site-g.css">
+  <link rel="stylesheet" href="world-h.css">
+  <link rel="stylesheet" href="loader.css">
+  <!-- js + loader: html.is-loading holds the vortex and the hero copy until loader.js
+       reveals the page ("mos:reveal"). Skipped with reduced motion; the failsafe
+       reveals the page even if loader.js never runs. -->
+  <script>(function (d) { d.classList.add('js'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) return; d.classList.add('is-loading');
+    window.__mosFailsafe = setTimeout(function () { var l = document.getElementById('mos-loader'); if (l) l.remove(); d.classList.remove('is-loading'); dispatchEvent(new Event('mos:reveal')); }, 12000); })(document.documentElement);</script>
+  <!-- Structured data (schema.org), written by scripts/build.mjs from content.js and
+       prices.js (each language page gets its own). Do not edit by hand. main.js
+       (renderJsonLd) rebuilds it after a language or currency switch. -->
+  <script type="application/ld+json" id="ld-json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.mercuriusos.com/#organization",
+        "name": "Mercurius OS",
+        "url": "https://www.mercuriusos.com/",
+        "logo": "https://www.mercuriusos.com/assets/logo.png",
+        "email": "info@mercuriusos.com"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.mercuriusos.com/#website",
+        "url": "https://www.mercuriusos.com/",
+        "name": "Mercurius OS",
+        "inLanguage": [
+          "nl",
+          "en",
+          "no",
+          "sv",
+          "da",
+          "fi"
+        ],
+        "publisher": {
+          "@id": "https://www.mercuriusos.com/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.mercuriusos.com/#software",
+        "name": "Mercurius OS",
+        "url": "https://www.mercuriusos.com/",
+        "description": "Mercurius OS begrijpt, creëert en optimaliseert content voor elk social kanaal. Autonome AI-agents orkestreren je volledige socialmedialandschap.",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Social media management",
+        "operatingSystem": "Web",
+        "inLanguage": "nl",
+        "image": "https://www.mercuriusos.com/assets/og-image.png",
+        "publisher": {
+          "@id": "https://www.mercuriusos.com/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Starter — AI-Assisted",
+            "description": "Marketingteams die AI willen inzetten als slimme assistent.",
+            "price": "99",
+            "priceCurrency": "EUR",
+            "url": "https://www.mercuriusos.com/#pricing"
+          },
+          {
+            "@type": "Offer",
+            "name": "Growth — Agentic Workflow",
+            "description": "Bedrijven die contentcreatie en distributie willen automatiseren.",
+            "price": "299",
+            "priceCurrency": "EUR",
+            "url": "https://www.mercuriusos.com/#pricing"
+          },
+          {
+            "@type": "Offer",
+            "name": "Enterprise — Autonomous OS",
+            "description": "Organisaties die een volledig autonoom social ecosysteem willen.",
+            "price": "899",
+            "priceCurrency": "EUR",
+            "url": "https://www.mercuriusos.com/#pricing"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.mercuriusos.com/#faq",
+        "inLanguage": "nl",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wat is een 'AI-agent' binnen mijn pakket?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Een agent is een gespecialiseerd AI-model dat een specifieke taak autonoom uitvoert. De Vision Agent analyseert en knipt bijvoorbeeld video's, terwijl de Listening Agent live conversaties op X monitort. In het Growth-plan werken deze agents naadloos samen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Verbruiken de AI-agents credits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee, wij geloven niet in onvoorspelbare credit-pakketten. Binnen je abonnement kun je onbeperkt content genereren en orkestreren binnen de limieten van je gekozen pakket."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kunnen we maandelijks upgraden of downgraden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Zeker. Mercurius OS groeit met je mee. Je kunt je abonnement elk moment aanpassen via je dashboard."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Met welke systemen koppelt Mercurius OS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In het Growth-pakket koppel je native met HubSpot en Salesforce. Enterprise voegt een volledige datalake en custom API-koppelingen toe. Starter werkt met handmatige input."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kan ik Mercurius OS eerst uitproberen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Starter en Growth starten met een gratis trial van 14 dagen. Voor Enterprise plannen we eerst een demo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Welke support krijg ik?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Starter heeft e-mailsupport. Growth krijgt priority support en een Slack-kanaal. Enterprise krijgt een dedicated AI Engineer en Account Manager."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wat levert jaarlijks betalen op?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bij jaarlijkse betaling krijg je 20% korting op je pakket."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-c="a11y.skip">Naar de inhoud</a>
+
+  <!-- LOADER "Quicksilver" (loader.js): one drop of liquid metal buds a droplet per
+       channel while the page loads, folds them back in, collapses into the vortex
+       neck and opens an iris onto the hero. Decorative: hidden from assistive tech. -->
+  <div class="mosl" id="mos-loader" aria-hidden="true">
+    <canvas class="mosl__gl"></canvas>
+    <canvas class="mosl__fx"></canvas>
+    <div class="mosl__tags"></div>
+    <p class="mosl__meta mosl__meta--tl"><span class="mosl__ln"><span>(00) <b>·</b> Mercurius OS</span></span></p>
+    <p class="mosl__meta mosl__meta--tr"><span class="mosl__ln" style="--i:1"><span>Agents <b class="mosl__dot">●</b> <span class="mosl__state" data-l-state>booting</span></span></span></p>
+    <div class="mosl__foot">
+      <ol class="mosl__log">
+        <li class="mosl__ln" style="--i:2" data-l-step><span><b>01</b><span>Ingest &amp; analyse</span><em>—</em></span></li>
+        <li class="mosl__ln" style="--i:3" data-l-step><span><b>02</b><span>Vision · short-form</span><em>—</em></span></li>
+        <li class="mosl__ln" style="--i:4" data-l-step><span><b>03</b><span>Predict · B2B</span><em>—</em></span></li>
+        <li class="mosl__ln" style="--i:5" data-l-step><span><b>04</b><span>Context · real-time</span><em>—</em></span></li>
+      </ol>
+      <p class="mosl__count"><span class="mosl__ln" style="--i:2"><span><span class="mosl__digits">000</span><span class="mosl__pct">%</span></span></span></p>
+    </div>
+    <div class="mosl__bar"><i></i></div>
+  </div>
+  <script src="loader.js"></script>
+
+
+  <!-- Platform brand icons (Simple Icons, CC0). Used via <use href="#i-…"> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+      <symbol id="i-pinterest" viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+      <symbol id="i-threads" viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></symbol>
+      <symbol id="i-bluesky" viewBox="0 0 24 24"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- HEADER / NAV ==========================================================
+       JS hooks: .site-header.is-scrolled when scrollY > 8; #nav-toggle toggles
+       .site-header.is-open + aria-expanded; Esc closes; link click closes. -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="logo" href="#top" data-c-label="a11y.home" aria-label="Mercurius OS home">
+        <img class="logo__mark" src="assets/logo-128.png" width="36" height="36" alt="">
+        <span class="logo__word">Mercurius <span class="logo__os">OS</span></span>
+      </a>
+
+      <nav class="nav" id="site-nav" data-c-label="a11y.mainNav" aria-label="Hoofdmenu">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#platform" data-c="nav.platform">Platform</a></li>
+          <li><a class="nav__link" href="#workflow" data-c="nav.workflow">Agents in actie</a></li>
+          <li><a class="nav__link" href="#case" data-c="nav.cases">Use case</a></li>
+          <li><a class="nav__link" href="#pricing" data-c="nav.pricing">Prijzen</a></li>
+          <li><a class="nav__link" href="#faq" data-c="nav.faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta btn--shine" href="#demo" data-intent="demo"><span data-c="nav.cta">Boek een demo</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+      </nav>
+
+      <!-- LANGUAGE SWITCH: dropdown. Opens on hover (fine pointers) and on
+           click/Enter via .lang.is-open (main.js §0). Hidden without JS. -->
+      <div class="lang js-only" data-switch="lang" data-active="nl">
+        <button class="lang__trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Taal: Nederlands">
+          <svg class="lang__globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>
+          <span class="lang__code" data-lang-code>NL</span>
+          <svg class="lang__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg>
+        </button>
+        <div class="lang__menu" id="lang-menu">
+          <button class="lang__opt" type="button" data-lang="nl" lang="nl" aria-pressed="true"><span>Nederlands</span><small>NL</small></button>
+          <button class="lang__opt" type="button" data-lang="en" lang="en" aria-pressed="false"><span>English</span><small>EN</small></button>
+          <button class="lang__opt" type="button" data-lang="no" lang="no" aria-pressed="false"><span>Norsk</span><small>NO</small></button>
+          <button class="lang__opt" type="button" data-lang="sv" lang="sv" aria-pressed="false"><span>Svenska</span><small>SV</small></button>
+          <button class="lang__opt" type="button" data-lang="da" lang="da" aria-pressed="false"><span>Dansk</span><small>DA</small></button>
+          <button class="lang__opt" type="button" data-lang="fi" lang="fi" aria-pressed="false"><span>Suomi</span><small>FI</small></button>
+        </div>
+      </div>
+
+      <!-- CURRENCY SWITCH: same dropdown as the language switch. Options are
+           built from prices.js by main.js §0b (names follow the language). -->
+      <div class="lang lang--currency js-only" data-switch="currency" data-active="EUR">
+        <button class="lang__trigger" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="currency-menu" aria-label="Valuta: Euro">
+          <span class="lang__symbol" data-currency-symbol aria-hidden="true">€</span>
+          <span class="lang__code" data-currency-code>EUR</span>
+          <svg class="lang__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg>
+        </button>
+        <div class="lang__menu" id="currency-menu"></div>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="visually-hidden" data-c="nav.menuOpen">Menu openen</span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO (brief: CTA optie 3 "Innovatie Focus") ========================
+         Interactive: [data-demo] runs a simulated agent workflow (main.js §10)
+         when it scrolls into view; [data-demo-replay] replays it. Pointer
+         tilt + spotlight on fine pointers. Markup ships in the FINISHED state
+         so no-JS / reduced-motion visitors see a complete dashboard. -->
+    <!-- HERO G: copy only; the vortex is page-wide (vortex-g.js) -->
+    <section class="hg" aria-labelledby="t">
+      <div class="hg__guides" aria-hidden="true"></div>
+      <p class="hg__meta hg__meta--tl" aria-hidden="true">(01) <b>·</b> Social media OS</p>
+      <p class="hg__meta hg__meta--tr" aria-hidden="true">Feedback Loop <b>●</b> live</p>
+
+      <div class="container hg__copy">
+        <div class="hg__left">
+          <p class="hg__kicker rise" style="--d:0ms" data-c="hero.kicker">Mercurius OS · AI Intelligence</p>
+          <h1 class="hg__title rise" style="--d:60ms" id="t"><span data-c="hero.titleStart">Eén bron erin.</span><br><span class="hero__highlight" data-c="hero.titleHighlight">Content voor elk kanaal</span> <span data-c="hero.titleEnd">eruit.</span></h1>
+          <p class="hg__sub rise" style="--d:110ms" data-c="hero.lead">AI-agents doen het werk, jij houdt de regie.</p>
+          <div class="hero__actions rise" style="--d:160ms">
+            <a class="btn btn--primary btn--lg btn--shine" href="#demo" data-intent="trial"><span data-c="hero.ctaPrimary">Activeer je AI-Agents</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        <p class="hg__note rise" style="--d:260ms"><span class="hg__note-k" data-c="hero.funnel.core">Mercurius OS</span><span data-c="hero.note">AI-agents creëren content voor elk kanaal en worden slimmer van elke reactie.</span></p>
+            </div>
+      <p class="hg__meta hg__meta--mid" aria-hidden="true"><i></i>Houd ingedrukt</p>
+    </section>
+
+    <!-- PLATFORM — klikbaar dashboard-element ==============================
+         JS hooks: each .channel button (data-group) sets aria-pressed, marks
+         siblings in the same group .is-related, and shows the matching
+         .channel-group (others get [hidden]). Without JS all groups show. -->
+    <section class="section section--tint" id="platform" aria-labelledby="platform-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow" data-c="platform.eyebrow">Platform</p>
+          <h2 id="platform-title" data-c="platform.ai.title">Het eerste AI-native besturingssysteem voor je social landschap</h2>
+          <p class="section-head__intro" data-c="platform.ai.intro">Waar traditionele marketingsoftware stopt bij het inplannen van een post, fungeert Mercurius OS als de centrale intelligentielaag. Het activeert autonome workflows en orkestreert gespecialiseerde AI-agents die de specifieke dynamiek van elk kanaal begrijpen, creëren en optimaliseren.</p>
+        </header>
+
+        <div class="dash reveal">
+          <div class="dash__bar"><span></span><span></span><span></span><b data-c="platform.dashTitle">Mercurius OS · Kanalen</b></div>
+          <div class="dash__body">
+            <div class="channels" role="group" aria-labelledby="channels-label">
+              <p class="dash__label" id="channels-label" data-c="platform.pickLabel">Kies een platform</p>
+              <div class="channels__grid">
+                <button class="channel" type="button" style="--brand:#E4405F" data-group="visual" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-instagram"/></svg>
+                  <span class="channel__name" data-c="platform.channels.0.name">Instagram</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#ffffff" data-group="visual" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-tiktok"/></svg>
+                  <span class="channel__name" data-c="platform.channels.1.name">TikTok</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#BD081C" data-group="visual" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-pinterest"/></svg>
+                  <span class="channel__name" data-c="platform.channels.2.name">Pinterest</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#0A66C2" data-group="b2b" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                  <span class="channel__name" data-c="platform.channels.3.name">LinkedIn</span>
+                  <span class="channel__sub" data-c="platform.channels.3.sub">Profiel &amp; bedrijfspagina</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#0866FF" data-group="b2b" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-facebook"/></svg>
+                  <span class="channel__name" data-c="platform.channels.4.name">Facebook</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#ffffff" data-group="realtime" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-threads"/></svg>
+                  <span class="channel__name" data-c="platform.channels.5.name">Threads</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#ffffff" data-group="realtime" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-x"/></svg>
+                  <span class="channel__name" data-c="platform.channels.6.name">X</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#1185FE" data-group="realtime" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-bluesky"/></svg>
+                  <span class="channel__name" data-c="platform.channels.8.name">Bluesky</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#25D366" data-group="realtime" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                  <span class="channel__name" data-c="platform.channels.9.name">WhatsApp</span>
+                </button>
+                <button class="channel" type="button" style="--brand:#FF0000" data-group="video" aria-pressed="false" aria-controls="channel-panel">
+                  <svg class="channel__logo" aria-hidden="true"><use href="#i-youtube"/></svg>
+                  <span class="channel__name" data-c="platform.channels.7.name">YouTube</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="channel-panel" id="channel-panel">
+              <div class="channel-panel__prompt js-only">
+                <span class="channel-panel__pulse" aria-hidden="true"></span>
+                <p data-c="platform.prompt">Klik op een platform om te zien wat Mercurius OS daar voor je doet.</p>
+              </div>
+              <article class="channel-group" data-group="visual">
+                <p class="channel-group__platforms" data-c="platform.groups.visual.platforms">Instagram, TikTok &amp; Pinterest</p>
+                <h3 data-c="platform.ai.groups.visual.title">Vision &amp; Trend AI</h3>
+                <p data-c="platform.ai.groups.visual.text">Onze visuele AI-agents scannen live trending formats en herkennen direct welke visuele haken presteren. Het systeem voedt deze intelligentie direct terug in de generatieve AI-fase, waardoor je videoproductie (reels, carrousels) zichzelf continu autonoom optimaliseert.</p>
+              </article>
+              <article class="channel-group" data-group="b2b">
+                <p class="channel-group__platforms" data-c="platform.groups.b2b.platforms">LinkedIn (profiel &amp; bedrijfspagina) &amp; Facebook</p>
+                <h3 data-c="platform.ai.groups.b2b.title">Predictive Business AI</h3>
+                <p data-c="platform.ai.groups.b2b.text">Geen onderbuikgevoel, maar datagestuurde beslissingen. De AI koppelt live markttrends aan directe signalen uit je CRM. Hierdoor voorspelt en target het systeem exact welke B2B- en B2C-content converteert op basis van harde business data.</p>
+              </article>
+              <article class="channel-group" data-group="realtime">
+                <p class="channel-group__platforms" data-c="platform.groups.realtime.platforms">X, Threads, Bluesky &amp; WhatsApp</p>
+                <h3 data-c="platform.ai.groups.realtime.title">Real-time Agentic Action</h3>
+                <p data-c="platform.ai.groups.realtime.text">Geen statische rapportages achteraf, maar een AI die live anticipeert. De conversatie-agents monitoren merkvermeldingen en opkomende discussies en genereren direct realtime acties, contextuele antwoorden en support-workflows.</p>
+              </article>
+              <article class="channel-group" data-group="video">
+                <p class="channel-group__platforms" data-c="platform.groups.video.platforms">YouTube</p>
+                <h3 data-c="platform.ai.groups.video.title">Multimodale Video AI</h3>
+                <p data-c="platform.ai.groups.video.text">Laat AI je video-orkestratie overnemen. Het systeem analyseert longform videoprestaties en zet deze via slimme cross-channel AI direct om in geoptimaliseerde, kanaalspecifieke short-form formats.</p>
+              </article>
+            </div>
+            <!-- main.js reads the chosen platform's text out here (a panel that only toggles
+                 [hidden] is not announced reliably, e.g. by VoiceOver) -->
+            <p class="visually-hidden" aria-live="polite" data-channel-live></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         THE WORLD (prototype-h). Everything after the platform is one scroll-driven
+         world: engine.js (timeline, camera moves, the thread) + chapters.js (8 chapters)
+         + the page-wide vortex (vortex-g.js) that chapters.js steers through VG.pose.
+         Same markup, ids and data-c keys as before, so main.js still runs the demo,
+         ROI calculator, billing toggle, form, CTA intent and the NL/EN switch.
+         ===================================================================== -->
+    <canvas class="w-overlay" data-overlay aria-hidden="true"></canvas>
+    <div class="w-world" aria-hidden="true">
+      <div class="w-plane" data-plane><canvas></canvas><div class="w-pins" data-pins></div><div class="w-hits" data-hits></div></div>
+    </div>
+
+    <div class="w-stage">
+      <!-- 03 · agents in action: the live workflow demo -->
+      <section class="w-chapter" data-chapter="workflow" id="workflow" aria-labelledby="workflow-title">
+        <div class="w-left w-mid">
+          <div class="w-copy" data-in="-0.06" data-dur="0.1" data-out="0.9">
+            <p class="eyebrow w-idx" data-idx="03" data-c="workflow.eyebrow">Use case in de praktijk</p>
+            <h2 id="workflow-title" data-c="workflow.title">Van 1 YouTube-video naar een autonome cross-channel campagne in 5 minuten</h2>
+            <p class="section-head__intro" data-c="workflow.intro">Traditioneel kost het een contentteam dagen om een video te bewerken, teksten te schrijven en alles in te plannen. Met Mercurius OS activeer je één workflow, waarna gespecialiseerde AI-agents het werk volledig autonoom overnemen, optimaliseren en distribueren.</p>
+          </div>
+        </div>
+        <div class="w-mock" data-in="-0.02" data-dur="0.14" data-fly="depth" data-out="1.06">
+        <div class="hero__visual" data-demo>
+          <div class="hero__tilt">
+            <div class="mock">
+              <div class="mock__bar" aria-hidden="true"><span></span><span></span><span></span><div class="mock__url">app.mercuriusos.com</div></div>
+              <div class="mock__body">
+                <aside class="mock__side" aria-hidden="true">
+                  <i class="mock__logo"></i>
+                  <i class="is-active"></i><i></i><i></i><i></i>
+                </aside>
+                <div class="mock__main">
+                  <div class="mock__head" aria-hidden="true">
+                    <b data-c="hero.demo.title">Workflow · Productdemo</b>
+                    <span class="mock__timer" data-demo-timer><i></i><span>04:52</span></span>
+                  </div>
+                  <div class="mock__source" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><use href="#i-youtube"/></svg>
+                    <span data-c="hero.demo.source">Master video</span><small data-c="hero.demo.sourceFile">productdemo.mp4 · 12:40</small>
+                  </div>
+                  <ul class="agents" aria-hidden="true">
+                    <li class="agent" data-agent="0" data-state="done"><i class="agent__dot"></i><div><b data-c="hero.demo.agents.0.name">Ingest Agent</b><small data-msg data-c="hero.demo.agents.0.done">3 gouden momenten gevonden</small><span class="agent__bar"><span></span></span></div><span class="agent__status" data-c="hero.demo.status.done">Klaar</span></li>
+                    <li class="agent" data-agent="1" data-state="done"><i class="agent__dot"></i><div><b data-c="hero.demo.agents.1.name">Video Agent</b><small data-msg data-c="hero.demo.agents.1.done">3 Reels &amp; TikToks klaar</small><span class="agent__bar"><span></span></span></div><span class="agent__status" data-c="hero.demo.status.done">Klaar</span></li>
+                    <li class="agent" data-agent="2" data-state="done"><i class="agent__dot"></i><div><b data-c="hero.demo.agents.2.name">B2B Agent</b><small data-msg data-c="hero.demo.agents.2.done">Carousel voor IT-beslissers klaar</small><span class="agent__bar"><span></span></span></div><span class="agent__status" data-c="hero.demo.status.done">Klaar</span></li>
+                    <li class="agent" data-agent="3" data-state="live"><i class="agent__dot"></i><div><b data-c="hero.demo.agents.3.name">Context Agent</b><small data-msg data-c="hero.demo.agents.3.done">Monitort mentions op X &amp; Threads</small><span class="agent__bar"><span></span></span></div><span class="agent__status" data-c="hero.demo.status.live">Live</span></li>
+                  </ul>
+                  <div class="mock__chart" aria-hidden="true">
+                    <small data-c="hero.demo.chart">Prestatiedata → Feedback Loop</small>
+                    <svg viewBox="0 0 320 80" preserveAspectRatio="none">
+                      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="currentColor" stop-opacity=".22"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
+                      <path class="mock__area" d="M0 66 C30 62 45 48 75 50 S120 34 150 38 S200 20 230 26 S285 8 320 10 V80 H0Z" fill="url(#g)"/>
+                      <path class="mock__line" pathLength="1" d="M0 66 C30 62 45 48 75 50 S120 34 150 38 S200 20 230 26 S285 8 320 10"/>
+                    </svg>
+                  </div>
+                  <div class="mock__foot">
+                    <span class="mock__count" aria-hidden="true"><span data-c="hero.demo.counter">Content-items klaar</span><b data-demo-count>5</b></span>
+                    <button class="mock__replay" type="button" data-demo-replay>
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>
+                      <span data-c="hero.demo.replay">Opnieuw afspelen</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card float-card--alert" data-float="reply" aria-hidden="true">
+              <span class="float-card__dot"></span>
+              <div><b data-c="hero.demo.floatReply.title">Antwoordsuggestie klaar</b><small data-c="hero.demo.floatReply.text">Discussie op X · zojuist</small></div>
+            </div>
+            <div class="float-card float-card--report" data-float="reels" aria-hidden="true">
+              <svg viewBox="0 0 20 20"><path d="M5 10.5 8.5 14 15 6.5"/></svg>
+              <div><b data-c="hero.demo.floatReels.title">3 Reels ingepland</b><small data-c="hero.demo.floatReels.text">TikTok &amp; Instagram · 18:00</small></div>
+            </div>
+          </div>
+          <p class="visually-hidden" aria-live="polite" data-demo-live></p>
+        </div>
+        </div>
+      </section>
+
+      <!-- 03 · the four agents, a journey along the timeline -->
+      <section class="w-chapter" data-chapter="steps" data-c-label="nav.workflow" aria-label="Agents in actie">
+        <p class="w-clock" data-in="0.02" data-out="0.84"><span data-i18n="example">Voorbeeld · gesimuleerde run</span><b data-clock aria-hidden="true">T+ 00:00</b></p>
+          <article class="tl-step w-station" data-station>
+            <span class="tl-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01M9.5 16h5"/></svg></span>
+            <p class="tl-step__label"><span data-c="workflow.steps.0.label">Stap 1</span> · <span data-c="workflow.steps.0.platforms">YouTube</span></p>
+            <h3 data-c="workflow.steps.0.title">De Ingest &amp; Analyse Agent</h3>
+            <p data-c="workflow.steps.0.text">Je uploadt een nieuwe video of productdemo op YouTube. De Analysis Agent bekijkt niet alleen de video, maar scant direct de eerste live kijkersdata en retentiescores. Het identificeert de absolute 'gouden momenten': de high-engagement segmenten.</p>
+          </article>
+          <article class="tl-step w-station" data-station style="--d:80ms">
+            <span class="tl-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg></span>
+            <p class="tl-step__label"><span data-c="workflow.steps.1.label">Stap 2</span> · <span data-c="workflow.steps.1.platforms">TikTok &amp; Instagram</span></p>
+            <h3 data-c="workflow.steps.1.title">De Multimodale Video Agent</h3>
+            <p data-c="workflow.steps.1.text">De Vision-AI pakt deze gouden momenten en knipt ze automatisch op in 3 short-form video's (Reels/TikToks). De agent voegt trending audio-suggesties toe, genereert dynamische ondertitels en past de visuele 'hook' aan op basis van wat op dit exacte moment viraal gaat op TikTok.</p>
+          </article>
+          <article class="tl-step w-station" data-station style="--d:160ms">
+            <span class="tl-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+            <p class="tl-step__label"><span data-c="workflow.steps.2.label">Stap 3</span> · <span data-c="workflow.steps.2.platforms">LinkedIn &amp; Facebook</span></p>
+            <h3 data-c="workflow.steps.2.title">De Predictive Business Agent</h3>
+            <p data-c="workflow.steps.2.text">Ondertussen vertaalt de B2B Agent de kernboodschap van de video naar een diepgaande tekst-carousel voor LinkedIn. De AI stopt niet bij tekst: het koppelt de content aan je HubSpot/Salesforce CRM-data en past de tone-of-voice automatisch aan om specifiek beslissers in de IT- of marketingsector (je doelgroep) aan te spreken.</p>
+          </article>
+          <article class="tl-step w-station" data-station style="--d:240ms">
+            <span class="tl-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6l1-7Z"/></svg></span>
+            <p class="tl-step__label"><span data-c="workflow.steps.3.label">Stap 4</span> · <span data-c="workflow.steps.3.platforms">X, Threads &amp; WhatsApp</span></p>
+            <h3 data-c="workflow.steps.3.title">De Real-time Context Agent</h3>
+            <p data-c="workflow.steps.3.text">De video lokt reacties en discussies uit. De Conversation Agent monitort de mentions live. Zodra er op X een inhoudelijke discussie ontstaat over het onderwerp, stelt de agent in je dashboard direct een vlijmscherp, contextueel antwoord voor om de autoriteit van je merk te versterken. Klantvragen die via WhatsApp binnenkomen over de video, worden direct gecategoriseerd en doorgestuurd naar support.</p>
+          </article>
+        <div class="w-cta" data-in="0.86" data-dur="0.08" data-fly="depth">
+        <div class="cta-band">
+          <div class="cta-band__copy">
+            <h2 class="cta-band__title" data-c="cta1.title">Stop met handmatig posten. Start met autonoom groeien.</h2>
+            <p data-c="cta1.text">Laat onze AI-agents je social media-kanalen orkestreren terwijl jij je focust op de strategie. Ontdek hoeveel tijd je team bespaart.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--light btn--lg btn--shine" href="#demo" data-intent="audit"><span data-c="cta1.button">Vraag een AI&#8209;Social Audit aan</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+            <a class="btn btn--outline-light btn--lg btn--shine" href="#roi"><span data-c="cta1.buttonSecondary">Bereken je AI-tijdsbesparing</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- 04 · the feedback loop: straight down the vortex -->
+      <section class="w-chapter" data-chapter="loop" id="loop" aria-labelledby="loop-title">
+        <div class="w-left w-mid">
+          <div class="loop__copy w-copy" data-in="0.04" data-out="0.94">
+        <div class="loop__copy">
+          <p class="eyebrow eyebrow--on-dark w-idx" data-idx="04" data-c="loop.eyebrow">Feedback Loop</p>
+          <h2 id="loop-title" data-c="loop.title">De echte kracht van onze AI: de Feedback Loop</h2>
+          <p class="loop__lead" data-c="loop.lead">Een gesloten leercyclus waarin het systeem niet alleen content publiceert, maar continu leert van de prestatiedata.</p>
+          <p data-c="loop.text">Deze waardevolle data wordt vervolgens direct ingezet om de creatie van nieuwe, geoptimaliseerde content aan te sturen. Zo blijft het platform zichzelf voortdurend verbeteren.</p>
+        </div>
+          </div>
+        </div>
+        <ol class="w-orbit">
+            <li class="w-ostep" data-ostep="1">
+              <span class="cycle__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>
+              <b data-c="loop.steps.0.title">Creëren</b><small data-c="loop.steps.0.text">AI-agents maken content voor de dynamiek van elk kanaal.</small>
+            </li>
+            <li class="w-ostep" data-ostep="2">
+              <span class="cycle__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg></span>
+              <b data-c="loop.steps.1.title">Publiceren</b><small data-c="loop.steps.1.text">Eén workflow orkestreert al je kanalen tegelijk.</small>
+            </li>
+            <li class="w-ostep" data-ostep="3">
+              <span class="cycle__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+              <b data-c="loop.steps.2.title">Meten</b><small data-c="loop.steps.2.text">Prestatiedata komt per post en per kanaal binnen.</small>
+            </li>
+            <li class="w-ostep" data-ostep="4">
+              <span class="cycle__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></svg></span>
+              <b data-c="loop.steps.3.title">Leren</b><small data-c="loop.steps.3.text">Wat werkt, stuurt direct de volgende content aan.</small>
+            </li>
+        </ol>
+      </section>
+
+      <!-- 05 · ROI: the hourglass -->
+      <section class="w-chapter" data-chapter="roi" id="roi" aria-labelledby="roi-title">
+        <div class="w-roi">
+          <div class="w-roi__head" data-in="0.02" data-out="0.95">
+        <header class="section-head">
+          <p class="eyebrow w-idx" data-idx="05" data-c="roi.eyebrow">ROI-calculator</p>
+          <h2 id="roi-title" data-c="roi.title">Hoeveel tijd bespaart jouw team?</h2>
+          <p class="section-head__intro" data-c="roi.intro">Vul je eigen cijfers in en zie direct hoeveel uur en budget AI-agents je elke maand teruggeven.</p>
+        </header>
+          </div>
+          <div class="w-roi__calc" data-in="0.06" data-dur="0.12" data-fly="depth" data-out="0.97">
+        <div class="dash roi" data-roi>
+          <div class="dash__bar"><span></span><span></span><span></span><b data-c="roi.dashTitle">Mercurius OS · Tijdsbesparing</b></div>
+          <div class="roi__body">
+            <div class="roi__inputs">
+              <div class="roi__field">
+                <div class="roi__head"><label for="roi-channels" data-c="roi.inputs.channels.label">Actieve social kanalen</label><output for="roi-channels" data-roi-out="channels">5</output></div>
+                <input id="roi-channels" type="range" min="1" max="12" step="1" value="5" data-roi-input="channels" aria-describedby="roi-channels-hint">
+                <p class="roi__hint" id="roi-channels-hint" data-c="roi.inputs.channels.hint">Instagram, LinkedIn, TikTok…</p>
+              </div>
+              <div class="roi__field">
+                <div class="roi__head"><label for="roi-posts" data-c="roi.inputs.posts.label">Posts per week, per kanaal</label><output for="roi-posts" data-roi-out="posts">4</output></div>
+                <input id="roi-posts" type="range" min="1" max="14" step="1" value="4" data-roi-input="posts" aria-describedby="roi-posts-hint">
+                <p class="roi__hint" id="roi-posts-hint" data-c="roi.inputs.posts.hint">Gemiddeld aantal publicaties</p>
+              </div>
+              <div class="roi__field">
+                <div class="roi__head"><label for="roi-minutes" data-c="roi.inputs.minutes.label">Minuten handwerk per post</label><output for="roi-minutes" data-roi-out="minutes">45 min</output></div>
+                <input id="roi-minutes" type="range" min="10" max="120" step="5" value="45" data-roi-input="minutes" aria-describedby="roi-minutes-hint">
+                <p class="roi__hint" id="roi-minutes-hint" data-c="roi.inputs.minutes.hint">Maken, aanpassen, inplannen en rapporteren</p>
+              </div>
+              <div class="roi__field">
+                <div class="roi__head"><label for="roi-rate" data-c="roi.inputs.rate.label">Uurtarief van je team</label><output for="roi-rate" data-roi-out="rate">€60/uur</output></div>
+                <input id="roi-rate" type="range" min="25" max="150" step="5" value="60" data-roi-input="rate" aria-describedby="roi-rate-hint">
+                <p class="roi__hint" id="roi-rate-hint" data-c="roi.inputs.rate.hint">Loonkosten of bureautarief</p>
+              </div>
+            </div>
+
+            <div class="roi__result">
+              <p class="roi__label" data-c="roi.resultLabel">Geschatte besparing per maand</p>
+              <p class="roi__money" data-roi-money>€2.730</p>
+              <dl class="roi__stats">
+                <div><dt data-c="roi.hoursLabel">uur per maand terug</dt><dd data-roi-hours>46</dd></div>
+                <div><dt data-c="roi.daysLabel">werkdagen per maand</dt><dd data-roi-days>5,7</dd></div>
+                <div><dt data-c="roi.yearLabel">per jaar</dt><dd data-roi-year>€32.760</dd></div>
+              </dl>
+              <div class="roi__bars" aria-hidden="true">
+                <div class="roi__bar"><span data-c="roi.barNow">Handwerk nu</span><span class="roi__track"><span data-roi-bar="now" style="--w:100%"></span></span><b data-roi-now>65 u</b></div>
+                <div class="roi__bar roi__bar--after"><span data-c="roi.barAfter">Met Mercurius OS</span><span class="roi__track"><span data-roi-bar="after" style="--w:30.0%"></span></span><b data-roi-after>19 u</b></div>
+              </div>
+              <p class="roi__assumption" data-roi-assumption>Schatting: Mercurius OS neemt ongeveer 70% van het handwerk over. Je exacte besparing berekenen we samen in de AI-Social Audit.</p>
+              <a class="btn btn--primary btn--lg btn--block btn--shine" href="#demo" data-intent="savings" data-roi-cta><span data-c="roi.cta">Vraag je AI-Social Audit aan</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+              <p class="visually-hidden" aria-live="polite" data-roi-live></p>
+            </div>
+          </div>
+        </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 · SaaS use case: down the line, step by step -->
+      <section class="w-chapter" data-chapter="case" id="case" aria-labelledby="case-title">
+        <div class="w-left w-mid w-case__aside">
+          <div class="case-layout__aside" data-in="-0.08" data-out="0.84">
+        <div>
+          <p class="eyebrow w-idx" data-idx="06" data-c="cases.eyebrow">SaaS use case</p>
+          <h2 id="case-title" data-c="cases.title">Van product-update naar high-converting trial sign-ups</h2>
+          <p class="case-layout__sub" data-c="cases.subtitle">Hoe SaaS-merk 'CloudScale' 310% meer free trials genereerde uit hun product launch</p>
+          <p class="case-layout__intro" data-c="cases.intro">Wanneer een SaaS-bedrijf een nieuwe feature lanceert, blijft de marketing vaak steken in één saaie blogpost en een statische LinkedIn-update. Mercurius OS verandert een product-update in een autonome, cross-channel conversiemachine door productdata rechtstreeks te koppelen aan marketingacties.</p>
+          <div class="stat">
+            <!-- the visible number counts up while you scroll (chapters.js); screen readers get the final one -->
+            <span class="visually-hidden" data-c="cases.stat.value">310%</span>
+            <span class="stat__value" data-c="cases.stat.value" aria-hidden="true">310%</span>
+            <span class="stat__label" data-c="cases.stat.label">meer free trials uit één product launch</span>
+          </div>
+        </div>
+          </div>
+        </div>
+        <ol class="w-case__steps">
+          <li class="case-step w-cstep" data-cstep>
+            <p class="case-step__kicker" data-c="cases.items.0.kicker">De trigger</p>
+            <h3 data-c="cases.items.0.title">Product Ingest Agent</h3>
+            <p data-c="cases.items.0.text">Het productteam pusht een nieuwe feature-release. De Mercurius Ingest Agent leest de technische documentatie en changelog. De AI begrijpt direct de value proposition en de doelgroep (bijv. DevOps Engineers).</p>
+          </li>
+          <li class="case-step w-cstep" data-cstep>
+            <p class="case-step__kicker" data-c="cases.items.1.kicker">De pitch</p>
+            <h3 data-c="cases.items.1.title">LinkedIn B2B Agent</h3>
+            <p data-c="cases.items.1.text">De agent bouwt automatisch een LinkedIn-campagne gericht op CTO's en Tech Leads. In plaats van algemene teksten personaliseert de AI de copy op basis van live CRM-data. Bedrijven die al in de sales-funnel zitten, krijgen automatisch een variant te zien die inspeelt op hun specifieke pijnpunten.</p>
+          </li>
+          <li class="case-step w-cstep" data-cstep>
+            <p class="case-step__kicker" data-c="cases.items.2.kicker">De demo</p>
+            <h3 data-c="cases.items.2.title">Vision &amp; TikTok Agent</h3>
+            <p data-c="cases.items.2.text">De visuele AI-agent maakt van de schermopnames van de nieuwe feature flitsende, scroll-stopping video's voor TikTok en YouTube Shorts. Het voegt automatisch dynamische zooms, code-overlays en trending tech-audiotracks toe om de aandacht van developers te grijpen.</p>
+          </li>
+          <li class="case-step w-cstep" data-cstep>
+            <p class="case-step__kicker" data-c="cases.items.3.kicker">Social listening op X &amp; Reddit</p>
+            <h3 data-c="cases.items.3.title">Real-time Context Agent</h3>
+            <p data-c="cases.items.3.text">Developers klagen op X (Twitter) en Threads over de traagheid van een concurrent. De Mercurius Listening Agent detecteert dit live en stelt de marketingmanager direct een kant-en-klaar antwoord voor:</p>
+            <figure class="reply">
+              <figcaption class="reply__label"><span class="reply__dot" aria-hidden="true"></span><span data-c="cases.items.3.quoteLabel">Voorgesteld antwoord</span></figcaption>
+              <blockquote data-c="cases.items.3.quote">Wij zagen dit probleem ook, daarom hebben we net feature X gelanceerd die dit 10x sneller oplost. Probeer het hier gratis.</blockquote>
+            </figure>
+          </li>
+          <li class="case-step w-cstep" data-cstep>
+            <p class="case-step__kicker" data-c="cases.items.4.kicker">Het resultaat</p>
+            <h3 data-c="cases.items.4.title">De Conversie Loop</h3>
+            <p data-c="cases.items.4.text">De AI-agents analyseren welke posts de meeste clicks naar de aanmeldpagina genereren. De presterende invalshoeken worden direct door de AI doorvertaald naar nieuwe content-variaties, waardoor de advertentiekosten dalen en de trial sign-ups stijgen.</p>
+          </li>
+        </ol>
+        <div class="w-cta" data-in="0.86" data-dur="0.08" data-fly="depth">
+        <div class="cta-band">
+          <div class="cta-band__copy">
+            <h2 class="cta-band__title" data-c="cta2.title">Zet social media om in een voorspelbare conversiemachine.</h2>
+            <p data-c="cta2.text">Koppel je CRM aan de intelligentielaag van Mercurius OS en laat AI-agents je content optimaliseren voor harde business data.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--light btn--lg btn--shine" href="#demo" data-intent="trial"><span data-c="cta2.buttonPrimary">Start je gratis Mercurius OS trial</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+            <a class="btn btn--outline-light btn--lg btn--shine" href="#demo" data-intent="demo"><span data-c="cta2.buttonSecondary">Boek een Live Agent Demo</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- 07 · pricing: the whirlpool under the plans -->
+      <section class="w-chapter" data-chapter="pricing" id="pricing" aria-labelledby="pricing-title">
+        <div class="w-pricing">
+          <div class="w-pricing__head" data-in="-0.04" data-out="0.97">
+        <header class="section-head section-head--center">
+          <p class="eyebrow w-idx" data-idx="07" data-c="pricing.eyebrow">Prijzen</p>
+          <h2 id="pricing-title" data-c="pricing.title">Welke AI-kracht krijg je voor welk bedrag?</h2>
+          <p class="section-head__intro" data-c="pricing.intro">Traditionele software rekent af op het aantal ingeplande posts. Mercurius OS niet: je betaalt voor de intensiteit van de AI. Het aantal actieve agents, de diepte van je CRM-integratie en de realtime reactiesnelheid.</p>
+        </header>
+        <div class="billing js-only" role="group" aria-labelledby="billing-label">
+          <span class="visually-hidden" id="billing-label" data-c="pricing.toggleLabel">Facturering</span>
+          <button class="billing__opt" type="button" data-billing="monthly" aria-pressed="false"><span data-c="pricing.monthly">Maandelijks</span></button>
+          <button class="billing__opt" type="button" data-billing="yearly" aria-pressed="true"><span data-c="pricing.yearly">Jaarlijks</span> <span class="billing__badge" data-c="pricing.discount">−20%</span></button>
+          <p class="visually-hidden" aria-live="polite" data-billing-live></p>
+        </div>
+          </div>
+        <div class="tiers">
+          <article class="tier" data-tier>
+            <p class="tier__tagline" data-c="pricing.tiers.0.tagline">Voor groeiende merken</p>
+            <h3 class="tier__name" id="tier-0-name"><span data-c="pricing.tiers.0.name">Starter</span> <span class="tier__mode" data-c="pricing.tiers.0.mode">AI-Assisted</span></h3>
+            <p class="tier__audience" data-c="pricing.tiers.0.audience">Marketingteams die AI willen inzetten als slimme assistent.</p>
+            <p class="tier__price"><span class="tier__amount" id="tier-0-amount" data-price="pricing.tiers.0.price" data-c="pricing.tiers.0.price.yearly">€99</span><span class="tier__per" data-c="pricing.per" aria-hidden="true">/ mnd</span><span class="visually-hidden" data-c="pricing.perLong">per maand</span></p>
+            <p class="tier__note" id="tier-0-note" data-price-note data-c="pricing.noteYearly">per maand, jaarlijks gefactureerd</p>
+            <a class="btn btn--ghost btn--block btn--shine" href="#demo" data-intent="trial" aria-labelledby="tier-0-cta tier-0-name tier-0-amount tier-0-note"><span id="tier-0-cta" data-c="pricing.tiers.0.cta">Start 14 dagen gratis trial</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+            <dl class="tier__rows">
+              <div><dt data-c="pricing.rowLabels.0">Social kanalen</dt><dd data-c="pricing.tiers.0.rows.0">Max. 5 kanalen</dd></div>
+              <div><dt data-c="pricing.rowLabels.1">AI Content Multiplier</dt><dd data-c="pricing.tiers.0.rows.1">Basis (tekst &amp; carousels)</dd></div>
+              <div><dt data-c="pricing.rowLabels.2">Autonome AI-agents</dt><dd data-c="pricing.tiers.0.rows.2">1 actieve agent (Content Creator)</dd></div>
+              <div><dt data-c="pricing.rowLabels.3">Data &amp; CRM-koppeling</dt><dd data-c="pricing.tiers.0.rows.3">Geen (alleen handmatige input)</dd></div>
+              <div><dt data-c="pricing.rowLabels.4">Social listening &amp; reactie</dt><dd data-c="pricing.tiers.0.rows.4">Rapportage achteraf</dd></div>
+              <div><dt data-c="pricing.rowLabels.5">Support</dt><dd data-c="pricing.tiers.0.rows.5">E-mailsupport</dd></div>
+            </dl>
+          </article>
+
+          <article class="tier tier--featured" data-tier>
+            <p class="tier__badge" data-c="pricing.tiers.1.tagline">Populairst voor SaaS &amp; Agencies</p>
+            <h3 class="tier__name" id="tier-1-name"><span data-c="pricing.tiers.1.name">Growth</span> <span class="tier__mode" data-c="pricing.tiers.1.mode">Agentic Workflow</span></h3>
+            <p class="tier__audience" data-c="pricing.tiers.1.audience">Bedrijven die contentcreatie en distributie willen automatiseren.</p>
+            <p class="tier__price"><span class="tier__amount" id="tier-1-amount" data-price="pricing.tiers.1.price" data-c="pricing.tiers.1.price.yearly">€299</span><span class="tier__per" data-c="pricing.per" aria-hidden="true">/ mnd</span><span class="visually-hidden" data-c="pricing.perLong">per maand</span></p>
+            <p class="tier__note" id="tier-1-note" data-price-note data-c="pricing.noteYearly">per maand, jaarlijks gefactureerd</p>
+            <a class="btn btn--primary btn--block btn--shine" href="#demo" data-intent="trial" aria-labelledby="tier-1-cta tier-1-name tier-1-amount tier-1-note"><span id="tier-1-cta" data-c="pricing.tiers.1.cta">Start 14 dagen gratis trial</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+            <dl class="tier__rows">
+              <div><dt data-c="pricing.rowLabels.0">Social kanalen</dt><dd data-c="pricing.tiers.1.rows.0">Onbeperkt</dd></div>
+              <div><dt data-c="pricing.rowLabels.1">AI Content Multiplier</dt><dd data-c="pricing.tiers.1.rows.1">Geavanceerd (Vision-AI voor video/Reels)</dd></div>
+              <div><dt data-c="pricing.rowLabels.2">Autonome AI-agents</dt><dd data-c="pricing.tiers.1.rows.2">4 actieve agents (Vision, Ingest, B2B, Listening)</dd></div>
+              <div><dt data-c="pricing.rowLabels.3">Data &amp; CRM-koppeling</dt><dd data-c="pricing.tiers.1.rows.3">Native CRM (HubSpot/Salesforce)</dd></div>
+              <div><dt data-c="pricing.rowLabels.4">Social listening &amp; reactie</dt><dd data-c="pricing.tiers.1.rows.4">Realtime suggesties binnen 15 min.</dd></div>
+              <div><dt data-c="pricing.rowLabels.5">Support</dt><dd data-c="pricing.tiers.1.rows.5">Priority support + Slack-kanaal</dd></div>
+            </dl>
+          </article>
+
+          <article class="tier" data-tier>
+            <p class="tier__tagline" data-c="pricing.tiers.2.tagline">Voor corporate marketing</p>
+            <h3 class="tier__name" id="tier-2-name"><span data-c="pricing.tiers.2.name">Enterprise</span> <span class="tier__mode" data-c="pricing.tiers.2.mode">Autonomous OS</span></h3>
+            <p class="tier__audience" data-c="pricing.tiers.2.audience">Organisaties die een volledig autonoom social ecosysteem willen.</p>
+            <p class="tier__price" id="tier-2-price"><span class="tier__from" data-c="pricing.from">Vanaf</span><span class="tier__amount" data-c="pricing.tiers.2.price.yearly">€899</span><span class="tier__per" data-c="pricing.per" aria-hidden="true">/ mnd</span><span class="visually-hidden" data-c="pricing.perLong">per maand</span></p>
+            <p class="tier__note" id="tier-2-note" data-c="pricing.enterpriseNote">Custom pricing op maat</p>
+            <a class="btn btn--ghost btn--block btn--shine" href="#demo" data-intent="enterprise" aria-labelledby="tier-2-cta tier-2-name tier-2-price tier-2-note"><span id="tier-2-cta" data-c="pricing.tiers.2.cta">Plan Enterprise Demo</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+            <dl class="tier__rows">
+              <div><dt data-c="pricing.rowLabels.0">Social kanalen</dt><dd data-c="pricing.tiers.2.rows.0">Onbeperkt + multi-brand</dd></div>
+              <div><dt data-c="pricing.rowLabels.1">AI Content Multiplier</dt><dd data-c="pricing.tiers.2.rows.1">Volledig multimodaal &amp; custom modellen</dd></div>
+              <div><dt data-c="pricing.rowLabels.2">Autonome AI-agents</dt><dd data-c="pricing.tiers.2.rows.2">Onbeperkt + custom getrainde agents</dd></div>
+              <div><dt data-c="pricing.rowLabels.3">Data &amp; CRM-koppeling</dt><dd data-c="pricing.tiers.2.rows.3">Volledige datalake &amp; custom API-koppelingen</dd></div>
+              <div><dt data-c="pricing.rowLabels.4">Social listening &amp; reactie</dt><dd data-c="pricing.tiers.2.rows.4">Instant autonome acties &amp; custom workflows</dd></div>
+              <div><dt data-c="pricing.rowLabels.5">Support</dt><dd data-c="pricing.tiers.2.rows.5">Dedicated AI Engineer &amp; Account Manager</dd></div>
+            </dl>
+          </article>
+        </div>
+          <div data-in="0.12" data-out="0.97">
+        <p class="assurance">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span data-c="pricing.assurance">Elk pakket bevat onze core planning engine. Je betaalt puur voor de intelligentie en rekenkracht van de AI-agents.</span>
+        </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 · FAQ -->
+      <section class="w-chapter" data-chapter="faq" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-layout w-faq">
+          <div data-in="0.0" data-out="0.64">
+        <header class="section-head">
+          <p class="eyebrow w-idx" data-idx="08" data-c="faq.eyebrow">FAQ</p>
+          <h2 id="faq-title" data-c="faq.title">Veelgestelde vragen</h2>
+        </header>
+          </div>
+          <div data-in="0.06" data-fly="right" data-out="0.64">
+        <div class="faq">
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.0.q">Wat is een 'AI-agent' binnen mijn pakket?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.0.a">Een agent is een gespecialiseerd AI-model dat een specifieke taak autonoom uitvoert. De Vision Agent analyseert en knipt bijvoorbeeld video's, terwijl de Listening Agent live conversaties op X monitort. In het Growth-plan werken deze agents naadloos samen.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.1.q">Verbruiken de AI-agents credits?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.1.a">Nee, wij geloven niet in onvoorspelbare credit-pakketten. Binnen je abonnement kun je onbeperkt content genereren en orkestreren binnen de limieten van je gekozen pakket.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.2.q">Kunnen we maandelijks upgraden of downgraden?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.2.a">Zeker. Mercurius OS groeit met je mee. Je kunt je abonnement elk moment aanpassen via je dashboard.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.3.q">Met welke systemen koppelt Mercurius OS?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.3.a">In het Growth-pakket koppel je native met HubSpot en Salesforce. Enterprise voegt een volledige datalake en custom API-koppelingen toe. Starter werkt met handmatige input.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.4.q">Kan ik Mercurius OS eerst uitproberen?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.4.a">Ja. Starter en Growth starten met een gratis trial van 14 dagen. Voor Enterprise plannen we eerst een demo.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.5.q">Welke support krijg ik?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.5.a">Starter heeft e-mailsupport. Growth krijgt priority support en een Slack-kanaal. Enterprise krijgt een dedicated AI Engineer en Account Manager.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary class="faq__q"><span data-c="faq.items.6.q">Wat levert jaarlijks betalen op?</span><i class="faq__icon" aria-hidden="true"></i></summary>
+            <div class="faq__a"><p data-c="faq.items.6.a">Bij jaarlijkse betaling krijg je 20% korting op je pakket.</p></div>
+          </details>
+        </div>
+          </div>
+        </div>
+        <!-- closing CTA — brief "Optie 3: De Innovatie Focus" -->
+        <div class="w-cta" data-in="0.7" data-dur="0.1" data-fly="depth">
+        <div class="cta-band">
+          <div class="cta-band__copy">
+            <h2 class="cta-band__title" data-c="cta3.title">Klaar voor het post-planning tijdperk?</h2>
+            <p data-c="cta3.text">Ervaar de kracht van het eerste AI-native besturingssysteem voor social media.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--light btn--lg btn--shine" href="#demo" data-intent="trial"><span data-c="cta3.button">Activeer je AI-Agents</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- 09 · live agent demo + footer, at dawn -->
+      <section class="w-chapter contact" data-chapter="demo" id="demo" aria-labelledby="demo-title">
+        <div class="w-demo" data-in="0.02" data-dur="0.14" data-fly="depth">
+      <div class="container contact__inner">
+        <div class="contact__copy">
+          <p class="eyebrow w-idx" data-idx="09" data-c="contact.eyebrow">Live Agent Demo</p>
+          <h2 id="demo-title" data-c="contact.title">Zie de AI-agents aan het werk</h2>
+          <p class="contact__text" data-c="contact.text">Vertel ons kort over je team en je kanalen. We laten zien wat Mercurius OS voor jouw socialmedialandschap kan doen.</p>
+          <ul class="checklist">
+            <li data-c="contact.points.0">Live demo van de agents op jouw kanalen</li>
+            <li data-c="contact.points.1">Advies over het pakket dat bij je past</li>
+            <li data-c="contact.points.2">Antwoord op je vragen over CRM-koppelingen</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form class="form" id="demo-form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="f-name"><span data-c="contact.form.name">Naam</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <p class="field__error" id="f-name-err" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-email"><span data-c="contact.form.email">Zakelijk e-mailadres</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+                <p class="field__error" id="f-email-err" hidden></p>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="field">
+                <label for="f-company"><span data-c="contact.form.company">Bedrijf</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="f-company-err">
+                <p class="field__error" id="f-company-err" hidden></p>
+              </div>
+              <div class="field">
+                <label for="f-size" data-c="contact.form.size">Teamgrootte</label>
+                <div class="select">
+                  <select id="f-size" name="size">
+                    <option value="" data-c="contact.form.sizePlaceholder">Kies…</option>
+                    <option data-c="contact.form.sizeOptions.0">1–10</option>
+                    <option data-c="contact.form.sizeOptions.1">11–50</option>
+                    <option data-c="contact.form.sizeOptions.2">51–200</option>
+                    <option data-c="contact.form.sizeOptions.3">201–1.000</option>
+                    <option data-c="contact.form.sizeOptions.4">1.000+</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-interest" data-c="contact.form.interest">Waar ben je in geïnteresseerd?</label>
+              <div class="select">
+                <select id="f-interest" name="interest">
+                  <option value="demo" data-c="contact.form.interestOptions.demo">Live Agent Demo</option>
+                  <option value="trial" data-c="contact.form.interestOptions.trial">Gratis trial (14 dagen)</option>
+                  <option value="audit" data-c="contact.form.interestOptions.audit">AI-Social Audit</option>
+                  <option value="enterprise" data-c="contact.form.interestOptions.enterprise">Enterprise demo</option>
+                  <option value="savings" data-c="contact.form.interestOptions.savings">Berekening AI-tijdsbesparing</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-message"><span data-c="contact.form.message">Welke kanalen gebruik je nu?</span> <span class="field__hint" data-c="contact.form.messageHint">Optioneel</span></label>
+              <textarea id="f-message" name="message" rows="4"></textarea>
+            </div>
+            <!-- honeypot: people never see or fill this; bots that do are quietly dropped (main.js) -->
+            <div class="visually-hidden" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <p class="field__error" id="demo-send-error" role="alert" hidden></p>
+            <button class="btn btn--primary btn--lg btn--block btn--shine" type="submit"><span data-c="contact.form.submit">Verstuur aanvraag</span><svg class="btn__icon btn__icon--right" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></button>
+            <!-- data-legal / data-company: filled (and shown) by scripts/build.mjs from content.js company -->
+            <p class="form__privacy"><span data-c="contact.form.privacy">We gebruiken je gegevens alleen om contact met je op te nemen over je aanvraag.</span><span data-legal="privacy"> <a href="privacy-policy/" target="_blank" rel="noopener" data-c="contact.form.privacyLink">Lees onze privacyverklaring.</a></span></p>
+          </form>
+
+          <div class="form-success" id="demo-success" role="status" hidden>
+            <span class="form-success__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9"/></svg></span>
+            <h3 tabindex="-1" data-c="contact.form.successTitle">Bedankt, we nemen contact op</h3>
+            <p data-c="contact.form.successText">We hebben je aanvraag ontvangen en nemen zo snel mogelijk contact met je op.</p>
+          </div>
+        </div>
+      </div>
+        </div>
+        <div class="w-footbar" data-in="0.1">
+  <footer class="site-footer w-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="logo logo--footer" href="#top" data-c-label="a11y.home" aria-label="Mercurius OS home">
+          <img class="logo__mark" src="assets/logo-128.png" width="36" height="36" alt="">
+          <span class="logo__word">Mercurius <span class="logo__os">OS</span></span>
+        </a>
+        <p data-c="footer.tagline">Het AI-native besturingssysteem voor social media.</p>
+      </div>
+      <nav class="site-footer__col" data-c-label="a11y.footerNav" aria-label="Footer">
+        <h2 class="site-footer__title" data-c="footer.navTitle">Product</h2>
+        <ul>
+          <li><a href="#platform" data-c="nav.platform">Platform</a></li>
+          <li><a href="#workflow" data-c="nav.workflow">Agents in actie</a></li>
+          <li><a href="#roi" data-c="footer.roi">ROI-calculator</a></li>
+          <li><a href="#case" data-c="nav.cases">Use case</a></li>
+          <li><a href="#pricing" data-c="nav.pricing">Prijzen</a></li>
+          <li><a href="#faq" data-c="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__col">
+        <h2 class="site-footer__title" data-c="footer.contactTitle">Contact</h2>
+        <ul>
+          <li><a href="mailto:info@mercuriusos.com" data-c="footer.email">info@mercuriusos.com</a></li>
+          <li><a href="#demo" data-intent="demo" data-c="nav.cta">Boek een demo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      <p data-c="footer.copyright">© 2026 Mercurius OS. Alle rechten voorbehouden.</p>
+      <p class="site-footer__company"><span data-company="name"><span class="co__v">Incapital B.V.</span></span><span data-company="address"><span class="co__v">Keizersgracht 391 A, 1016 EJ Amsterdam</span></span><span data-company="kvk"><span data-c="footer.kvk">KvK</span> <span class="co__v">62844768</span></span><span data-company="vat" hidden><span data-c="footer.vat">Btw</span> <span class="co__v"></span></span></p>
+      <ul>
+        <li data-legal="privacy"><a href="privacy-policy/" data-c="footer.privacy">Privacy</a></li>
+        <li data-legal="terms"><a href="terms-conditions/" data-c="footer.terms">Voorwaarden</a></li>
+        <li class="site-footer__credit"><span data-c="footer.credit">Website door</span>&nbsp;<a href="https://miscstudio.nl" target="_blank" rel="noopener">MISC STUDIO</a></li>
+      </ul>
+    </div>
+  </footer>
+        </div>
+      </section>
+    </div>
+    <div class="w-spacer" data-spacer></div>
+  </main>
+
+  <script src="vortex-g.js"></script>
+  <script src="content.js"></script>
+  <script src="content.en.js"></script>
+  <script src="content.no.js"></script>
+  <script src="content.sv.js"></script>
+  <script src="content.da.js"></script>
+  <script src="content.fi.js"></script>
+  <script src="prices.js"></script>
+  <!-- Demo form → EmailJS (main.js initForm). Fill in the three ids from emailjs.com
+       (Account → Public key, Email Services → Service ID, Email Templates → Template ID).
+       Template variables: {{name}} {{email}} {{company}} {{size}} {{interest}} {{message}}
+       {{lang}} {{page}}; set the template's Reply-To to {{email}}.
+       While any id is empty the form validates and shows the thank-you without sending.
+       main.js loads the EmailJS SDK itself, only when the form is used: no third-party
+       <script> here, so a slow CDN can never hold up the page (it used to stop after the
+       platform section). -->
+  <script>
+    window.MERCURIUS_EMAILJS = { publicKey: "f7G-WWInszKCe-eFH", serviceId: "service_2pu3q87", templateId: "template_h2dzhbh" };
+  </script>
+  <script src="main.js"></script>
+  <!-- the world: classic scripts so it also opens from file:// -->
+  <script src="engine.js"></script>
+  <script src="lib.js"></script>
+  <script src="chapters.js"></script>
+</body>
+</html>
